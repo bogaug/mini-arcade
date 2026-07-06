@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-4 fw-bold arcade-title">Choose your game</h1>
+    <p class="text-secondary">Ten classics, zero installs. Click a card and play.</p>
+</div>
+
+<div class="row g-4">
+    {% for g in games %}
+    <div class="col-12 col-sm-6 col-lg-4">
+        <a href="{{ url_for('game', slug=g.slug) }}" class="text-decoration-none">
+            <div class="card game-card h-100">
+                <div class="card-body">
+                    <div class="game-number">{{ '%02d' % loop.index }}</div>
+                    <h5 class="card-title fw-bold">{{ g.name }}</h5>
+                    <p class="card-text text-secondary small">{{ g.description }}</p>
+                </div>
+            </div>
+        </a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

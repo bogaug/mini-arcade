@@ -1,0 +1,99 @@
+/* Shared arcade theme for every page of the application. */
+
+body {
+    background: radial-gradient(circle at 50% 0%, #1d2340 0%, #0c0f1d 70%);
+    min-height: 100vh;
+    color: #e8e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.arcade-navbar {
+    background: rgba(0, 0, 0, 0.45);
+    border-bottom: 2px solid #4f5dff;
+}
+
+.arcade-navbar .navbar-brand {
+    letter-spacing: 4px;
+    color: #7f8cff;
+}
+
+.arcade-title {
+    color: #ffffff;
+    text-shadow: 0 0 18px rgba(97, 118, 255, 0.55);
+}
+
+/* Cards on the home page */
+.game-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(127, 140, 255, 0.35);
+    border-radius: 0.9rem;
+    color: #e8e8f0;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+    border-color: #7f8cff;
+    box-shadow: 0 0.6rem 1.6rem rgba(79, 93, 255, 0.35);
+}
+
+.game-number {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #7f8cff;
+    margin-bottom: 0.4rem;
+}
+
+/* Container that every game script renders into */
+.game-root {
+    display: inline-block;
+}
+
+.game-root canvas {
+    background: #10142a;
+    border: 2px solid #4f5dff;
+    border-radius: 0.6rem;
+    display: block;
+    max-width: 100%;
+}
+
+/* Small utility classes reused by several games */
+.hud {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+}
+
+.hud span {
+    background: rgba(79, 93, 255, 0.25);
+    border: 1px solid #4f5dff;
+    border-radius: 0.5rem;
+    padding: 0.25rem 0.9rem;
+}
+
+.grid-board {
+    display: grid;
+    gap: 6px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.grid-board button,
+.grid-board div.cell {
+    border: 1px solid rgba(127, 140, 255, 0.5);
+    background: #191f3d;
+    color: #e8e8f0;
+    border-radius: 0.4rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+}
